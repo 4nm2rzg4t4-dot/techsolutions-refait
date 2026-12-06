@@ -1,0 +1,1 @@
+<p id="pied"><?php echo $entreprise . " - " . $ville . " - " . $telephone . " - " . date("Y"); ?></p>

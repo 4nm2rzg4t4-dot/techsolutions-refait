@@ -1,0 +1,137 @@
+/* Feuille de style du site TechSolutions */
+
+/* Toute la page : fond beige comme le logo, contenu centré */
+body {
+  background-color: #ffefdd;
+  color: #333333;
+  font-family: Verdana, sans-serif;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Le logo, centré en haut de chaque page */
+.logo {
+  text-align: center;
+  margin: 0 0 15px 0;
+}
+
+/* Le menu horizontal */
+nav {
+  background-color: #1f4e79;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+.lien-menu {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Les titres */
+h1 {
+  color: #1f4e79;
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.slogan {
+  color: #e67e22;
+  font-size: 18px;
+  font-style: italic;
+  text-align: center;
+  margin-top: 0;
+}
+
+h2 {
+  color: #1f4e79;
+  border-bottom: 3px solid #e67e22;
+  padding-bottom: 5px;
+}
+
+a {
+  color: #1f4e79;
+}
+
+/* Les tableaux : en-tête bleu, traits gris */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+th {
+  background-color: #1f4e79;
+  color: #ffffff;
+  border: 1px solid #c5ccd3;
+  padding: 8px;
+}
+
+td {
+  border: 1px solid #c5ccd3;
+  padding: 8px;
+}
+
+/* Les formulaires (TP 12, partie F) */
+.formulaire {
+  background-color: #ffffff;
+  border: 1px solid #c5ccd3;
+  padding: 10px 20px;
+  max-width: 400px;
+}
+
+input, select, textarea {
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #c5ccd3;
+  font-family: Verdana, sans-serif;
+}
+
+button {
+  background-color: #e67e22;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+}
+
+.bouton-supprimer {
+  background-color: #b03a2e;
+  padding: 5px 12px;
+}
+
+/* Les messages */
+.erreur {
+  color: #b03a2e;
+  font-weight: bold;
+}
+
+.date {
+  color: #666666;
+  font-style: italic;
+}
+
+.rgpd {
+  color: #666666;
+  font-size: 13px;
+}
+
+/* Le bas de page */
+#pied {
+  text-align: center;
+  font-size: 14px;
+  border-top: 3px solid #e67e22;
+  padding-top: 15px;
+  margin-top: 40px;
+}
